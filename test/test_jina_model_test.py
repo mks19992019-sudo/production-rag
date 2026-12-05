@@ -13,16 +13,19 @@ document = model.embed_documents([
 
 q= model.embed_query('what is my name')
 
-
+#2048 dim
 print(len(q))
+
 
 print(len(document[0]))
 
 from sklearn.metrics.pairwise import cosine_similarity
 
-score = cosine_similarity([q],document)[0]
+score = cosine_similarity([q],document)
 print(score)
+# [[0.77551368 0.60250509 0.5118663 ]]
 #tesing
+
 
 
 

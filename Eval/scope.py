@@ -101,6 +101,7 @@ def run(top_k: int = 6,
             "score": evaluation.score,
             "reason": evaluation.reason,
         })
+        
 
     scores = [row["score"] for row in rows if row["score"] is not None]
     report = {
